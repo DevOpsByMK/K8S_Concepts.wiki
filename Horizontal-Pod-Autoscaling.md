@@ -1,4 +1,4 @@
-# Horizontal Pod Autoscaling
+# Horizontal Pod Autoscaling 
 
 * In Kubernetes, a HorizontalPodAutoscaler automatically updates a workload resource (such as a Deployment or StatefulSet), with the aim of automatically scaling the workload to match demand.
 
@@ -65,3 +65,6 @@ Open multiple terminals and execute load command so that load will get increase 
 To come out type CTRL+C so that you can come out and load will be reduced.
 
 After some time you execute kubectl get all -n hpa-demo you will find only one pod, one deployment and one replicaset.
+
+
+***
